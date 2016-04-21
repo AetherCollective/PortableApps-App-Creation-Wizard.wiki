@@ -1,6 +1,6 @@
 ### Welcome to the PortableApps-App-Creation-Wizard wiki!  
   
-PortableApps App Creation Wizard is a script that is designed to assist the user in creating portable apps quickly.  
+PortableApps App Creation Wizard is a simple GUI-based wizard for assisting developers creating PortableApps.  
   
 **Requirements:**  
   - PortableApps.com Suite Installed  
