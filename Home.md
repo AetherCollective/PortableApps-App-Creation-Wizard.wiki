@@ -1,13 +1,13 @@
-### Welcome to the PortableApps-App-Creation-Wizard wiki!
+### Welcome to the PortableApps-App-Creation-Wizard wiki!  
   
-PortableApps App Creation Wizard is a script that is designed to assist the user in creating portable apps quickly.
+PortableApps App Creation Wizard is a script that is designed to assist the user in creating portable apps quickly.  
   
-**Requirements:**
-  - PortableApps.com Suite Installed
-  - PortableApps.com Launcher Generator Installed
-  - This program is located at ```C:\PortableApps\``` where ```C``` is whatever drive letter PortableApps Platform is installed to.  
+**Requirements:**  
+  - PortableApps.com Suite Installed  
+  - PortableApps.com Launcher Generator Installed (and its requirements)  
+  - This program is installed in the PortableApps folder.  
   
-**Workflow:** 
+**Workflow:**  
 
 1. User is asked for the name of the Portable App the want to create. 
   - We will call this $AppName.
@@ -30,7 +30,7 @@ PortableApps App Creation Wizard is a script that is designed to assist the user
   - If you did not move the project into the proper folder, the script will ask you to manually add the icon.  
   
 6. User is informed if Launcher succeeded or failed. 
-  - At this point, if you didn't get any errors, you are ready to go. Launch the app and make sure it is working as intended.
+  - At this point, if you didn't get any errors, you are ready to go. Launch the app and make sure it is working as intended. It should work out-the-box.
   
 
 **Screenshots: **
