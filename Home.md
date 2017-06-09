@@ -34,5 +34,7 @@ PortableApps App Creation Wizard is a simple GUI-based wizard for assisting deve
   
 
 **Screenshots:**  
-#1 ![http://i.imgur.com/ELn0oIX.png](http://i.imgur.com/ELn0oIX.png)
-#2 ![http://i.prntscr.com/6bad3b04555c4bb696f48f4348ee15db.png](http://i.prntscr.com/6bad3b04555c4bb696f48f4348ee15db.png)
+#1 ![http://i.imgur.com/ELn0oIX.png](http://i.imgur.com/ELn0oIX.png)  
+===
+#2 ![http://i.prntscr.com/6bad3b04555c4bb696f48f4348ee15db.png](http://i.prntscr.com/6bad3b04555c4bb696f48f4348ee15db.png)  
+===
